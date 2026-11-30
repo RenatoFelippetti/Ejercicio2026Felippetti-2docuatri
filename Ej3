@@ -1,29 +1,25 @@
 #include <stdio.h>
 
-int main()
-{
-    int num;
+int main() {
+    int v[5];
+    int n;
 
-    scanf("%d", &num);
+    for (int i = 0; i < 5; i++) {
+        printf("Ingrese un valor: ");
+        scanf("%d", &v[i]);
+    }
 
-    if (num == 1) {
-        printf("As");
-    }
-    if (num == 10) {
-        printf("Sota");
-    }
-    if (num == 11) {
-        printf("Caballo");
-    }
-    if (num == 12) {
-        printf("Rey");
-    }
-    if (num >= 2 && num <= 9) {
-        printf("No es as ni figura");
-    }
-    if (num > 12 || num < 1) {
-        printf("Este no es un número de una carta de la baraja española");
-    }
+    do {
+        printf("Ingrese la posicion que desea consultar (0 a 4) o -1 para salir: ");
+        scanf("%d", &n);
+
+        if (n >= 0 && n < 5) {
+            printf("Valor: %d\n", v[n]);
+        } else if (n != -1) {
+            printf("Posicion incorrecta\n");
+        }
+
+    } while (n != -1);
 
     return 0;
 }
