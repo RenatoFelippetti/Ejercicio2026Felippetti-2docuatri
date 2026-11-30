@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+void comparar(int a[], int b[]) {
+    for (int i = 0; i < 5; i++) {
+        if (a[i] > b[i]) {
+            printf("%d es mayor. Pertenece al vector 1\n", a[i]);
+        } else if (b[i] > a[i]) {
+            printf("%d es mayor. Pertenece al vector 2\n", b[i]);
+        } else {
+            printf("Los valores son iguales\n");
+        }
+    }
+}
+
+int main() {
+    int a[5], b[5];
+
+    for (int i = 0; i < 5; i++) {
+        printf("Ingrese un valor para el vector 1: ");
+        scanf("%d", &a[i]);
+    }
+
+    for (int i = 0; i < 5; i++) {
+        printf("Ingrese un valor para el vector 2: ");
+        scanf("%d", &b[i]);
+    }
+
+    comparar(a, b);
+
+    return 0;
+}
