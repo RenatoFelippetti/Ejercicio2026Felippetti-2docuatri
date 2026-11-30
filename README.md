@@ -1,1 +1,1 @@
-!(C-MOD.png)
+![](/C-MOD.png)
