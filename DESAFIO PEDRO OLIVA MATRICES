@@ -1,0 +1,64 @@
+#include <stdio.h>
+
+int main() {
+    int and[4][3];
+    int or[4][3];
+    int xor[4][3];
+    int nand[4][3];
+
+    for (int i = 0; i < 4; i++) {
+        printf("Ingrese A: ");
+        scanf("%d", &and[i][0]);
+
+        printf("Ingrese B: ");
+        scanf("%d", &and[i][1]);
+
+        and[i][2] = and[i][0] && and[i][1];
+
+        or[i][0] = and[i][0];
+        or[i][1] = and[i][1];
+        or[i][2] = or[i][0] || or[i][1];
+
+        xor[i][0] = and[i][0];
+        xor[i][1] = and[i][1];
+        xor[i][2] = xor[i][0] != xor[i][1];
+
+        nand[i][0] = and[i][0];
+        nand[i][1] = and[i][1];
+        nand[i][2] = !(nand[i][0] && nand[i][1]);
+    }
+
+    printf("\nAND\n");
+    for (int i = 0; i < 4; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("%d ", and[i][j]);
+        }
+        printf("\n");
+    }
+
+    printf("\nOR\n");
+    for (int i = 0; i < 4; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("%d ", or[i][j]);
+        }
+        printf("\n");
+    }
+
+    printf("\nXOR\n");
+    for (int i = 0; i < 4; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("%d ", xor[i][j]);
+        }
+        printf("\n");
+    }
+
+    printf("\nNAND\n");
+    for (int i = 0; i < 4; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("%d ", nand[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
