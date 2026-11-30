@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+int main() {
+    int m[2][3][2];
+
+    for (int i = 0; i < 2; i++) {
+        for (int j = 0; j < 3; j++) {
+            for (int k = 0; k < 2; k++) {
+                printf("Ingrese un valor: ");
+                scanf("%d", &m[i][j][k]);
+            }
+        }
+    }
+
+    for (int i = 0; i < 2; i++) {
+        printf("Matriz %d\n", i + 1);
+
+        for (int j = 0; j < 3; j++) {
+            for (int k = 0; k < 2; k++) {
+                printf("%d ", m[i][j][k]);
+            }
+            printf("\n");
+        }
+    }
+
+    return 0;
+}
