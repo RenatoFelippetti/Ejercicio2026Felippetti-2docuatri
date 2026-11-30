@@ -1,0 +1,41 @@
+#include <stdio.h>
+
+struct Alumno {
+    char nombre[30];
+    int edad;
+    int anio;
+};
+
+int main() {
+    struct Alumno a;
+
+    printf("Ingrese el nombre: ");
+    scanf("%29s", a.nombre);
+
+    printf("Ingrese la edad: ");
+    scanf("%d", &a.edad);
+
+    printf("Ingrese el anio: ");
+    scanf("%d", &a.anio);
+
+    printf("\nDatos originales:\n");
+    printf("Nombre: %s\n", a.nombre);
+    printf("Edad: %d\n", a.edad);
+    printf("Anio: %d\n", a.anio);
+
+    printf("\nIngrese el nuevo nombre: ");
+    scanf("%29s", a.nombre);
+
+    printf("Ingrese la nueva edad: ");
+    scanf("%d", &a.edad);
+
+    printf("Ingrese el nuevo anio: ");
+    scanf("%d", &a.anio);
+
+    printf("\nDatos modificados:\n");
+    printf("Nombre: %s\n", a.nombre);
+    printf("Edad: %d\n", a.edad);
+    printf("Anio: %d\n", a.anio);
+
+    return 0;
+}
